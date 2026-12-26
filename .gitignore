@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.env
+*.csv
+!sample/observed.csv
+!sample/recovery.csv

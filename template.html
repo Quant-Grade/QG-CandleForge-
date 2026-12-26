@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>CandleForge | Repair replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071018;color:#edf5fa;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1080px,94%);margin:28px auto 70px}header,nav,.controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{justify-content:space-between}h1{font-size:clamp(24px,4vw,37px);letter-spacing:-.04em;margin:0}
+small{font:600 13px monospace;letter-spacing:.09em;color:#57ddbf}nav{margin:18px 0;justify-content:space-between}
+button{cursor:pointer;font:bold 15px system-ui;border:1px solid #385164;border-radius:8px;background:#132331;color:inherit;padding:10px 17px}
+button[aria-pressed=true],#next{background:#57ddbf;color:#081f22;border-color:#57ddbf}
+button:disabled{cursor:default;opacity:.45}button:focus-visible,summary:focus-visible{outline:3px solid #ffb55c;outline-offset:3px}
+button:enabled:hover{border-color:white}#frame{overflow:auto}svg{display:block;width:100%;height:auto;min-width:690px}
+.track{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;margin:14px 0}
+section,details{background:#0c1823;border:1px solid #243846;border-radius:14px;padding:18px 22px}
+p{margin:.45em 0;color:#bdd0df}ul{padding:0;margin:.45em 0;list-style:none;font:16px/1.6 monospace;white-space:pre}
+summary{color:#d8baff;cursor:pointer;font-weight:650}table{border-collapse:collapse;width:100%;margin:.8em 0}
+th,td{text-align:right;padding:6px;border-bottom:1px solid #304451}th:first-child,td:first-child{text-align:left}
+@media(max-width:680px){.track{grid-template-columns:1fr}button{padding:10px;font-size:14px}details{padding:12px}table{font-size:13px}}
+</style></head>
+<body><main>
+<header><div><small>RAVEBEAR  /  QUANT-GRADE</small><h1>Repair the missing minutes</h1></div><small>OFFLINE  ·  SYNTHETIC DATA</small></header>
+<nav aria-label="Replay controls">
+<div class="controls"><button id="north">North</button><button id="south">South</button></div>
+<div class="controls"><button id="reset">Reset</button><button id="back">Back</button><button id="next">Repair next gap</button></div></nav>
+<div id="frame" tabindex="0" aria-label="Price and coverage chart. Scroll sideways on small screens."></div>
+<div class="track" aria-live="polite">
+<section><small id="stage"></small><p id="note"></p></section>
+<section><small>REMAINING RANGES  /  UTC</small><ul id="ranges"></ul></section></div>
+<details id="review"><summary>Review the two South candles at 09:18 UTC</summary>
+<p>Both records pass the price checks. They disagree on the close. The chart marks that minute with an exclamation point and draws neither version.</p>
+<table><thead><tr><th>Row</th><th>Open</th><th>High</th><th>Low</th><th>Close</th><th>Volume</th></tr></thead>
+<tbody><tr><td>A</td><td>123</td><td>127</td><td>121</td><td><b>126</b></td><td>36</td></tr>
+<tr><td>B</td><td>123</td><td>127</td><td>121</td><td><b>123</b></td><td>36</td></tr></tbody></table>
+<p>Keep both until an independent source can settle the discrepancy. The repeated North candle at 09:10 has identical values and counts only once.</p></details>
+</main><script>
+const frames = /*FRAMES*/[];
+const el = id => document.getElementById(id);
+let step = 0, venue = 0;
+function draw() {
+  const frame = frames[step];
+  el("frame").innerHTML = frame.charts[venue];
+  el("stage").textContent = ["FIRST PASS","REPAIR 1 / 4","REPAIR 2 / 4","REPAIR 3 / 4","REPAIR 4 / 4","REPEAT PASS"][step] + "   ·   " + frame.missing + " MISSING";
+  el("note").textContent = frame.note;
+  el("ranges").innerHTML = (frame.ranges.length ? frame.ranges : ["No gaps remaining"]).map(s=>"<li>"+s+"</li>").join("");
+  el("back").disabled = step === 0;
+  el("next").disabled = step === frames.length - 1;
+  el("next").textContent = step < 4 ? "Repair next gap" : step === 4 ? "Run again" : "Repeat complete";
+  el("north").setAttribute("aria-pressed", String(venue === 0));
+  el("south").setAttribute("aria-pressed", String(venue === 1));
+}
+el("next").onclick = () => {if(step < frames.length-1){step++; venue = step < 3 ? 0 : 1; draw();}};
+el("back").onclick = () => {if(step){step--; venue = step < 3 ? 0 : 1; draw();}};
+el("reset").onclick = () => {step=0; venue=0; el("review").open=false; draw();};
+el("north").onclick = () => {venue=0; draw();};
+el("south").onclick = () => {venue=1; draw();};
+if(frames.length) draw();
+else el("frame").textContent = "Open demo.html for the complete replay.";
+</script></body></html>
