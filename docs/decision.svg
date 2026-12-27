@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 315" width="760" height="315" role="img"><title>CANDLEFORGE    /    One calendar per venue</title><rect width="760" height="315" rx="14" fill="#091725"/>
+<path d="M475 48 Q570 58 630 4 T765 8" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 53 Q570 63 630 9 T765 13" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 58 Q570 68 630 14 T765 18" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 63 Q570 73 630 19 T765 23" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 68 Q570 78 630 24 T765 28" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 73 Q570 83 630 29 T765 33" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 78 Q570 88 630 34 T765 38" fill="none" stroke="#183444" stroke-width="1.4"/>
+<text x="25" y="39" fill="#ffe6bf" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700">CANDLEFORGE    /    One calendar per venue</text>
+<line x1="25" y1="60" x2="735" y2="60" stroke="#39546a" stroke-width="2"/>
+<text x="130" y="93" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="500">09:00</text>
+<text x="230" y="93" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="500">09:04</text>
+<text x="330" y="93" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="500">09:08</text>
+<text x="430" y="93" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="500">09:12</text>
+<text x="530" y="93" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="500">09:16</text>
+<text x="630" y="93" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="500">09:20</text>
+<text x="25" y="126" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700">North</text>
+<circle cx="130" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="155" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="180" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="205" cy="118" r="6" fill="#68e0c8"/>
+<line x1="224" y1="112" x2="236" y2="124" stroke="#ffac61" stroke-width="3"/>
+<line x1="224" y1="124" x2="236" y2="112" stroke="#ffac61" stroke-width="3"/>
+<line x1="249" y1="112" x2="261" y2="124" stroke="#ffac61" stroke-width="3"/>
+<line x1="249" y1="124" x2="261" y2="112" stroke="#ffac61" stroke-width="3"/>
+<line x1="274" y1="112" x2="286" y2="124" stroke="#ffac61" stroke-width="3"/>
+<line x1="274" y1="124" x2="286" y2="112" stroke="#ffac61" stroke-width="3"/>
+<circle cx="305" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="330" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="355" cy="118" r="6" fill="#68e0c8"/>
+<text x="380" y="126" fill="#68e0c8" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700">=</text>
+<circle cx="405" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="430" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="455" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="480" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="505" cy="118" r="6" fill="#68e0c8"/>
+<line x1="524" y1="112" x2="536" y2="124" stroke="#ffac61" stroke-width="3"/>
+<line x1="524" y1="124" x2="536" y2="112" stroke="#ffac61" stroke-width="3"/>
+<circle cx="555" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="580" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="605" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="630" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="655" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="680" cy="118" r="6" fill="#68e0c8"/>
+<circle cx="705" cy="118" r="6" fill="#68e0c8"/>
+<text x="25" y="176" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700">South</text>
+<circle cx="130" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="155" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="180" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="205" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="230" cy="168" r="6" fill="#68e0c8"/>
+<line x1="249" y1="162" x2="261" y2="174" stroke="#ffac61" stroke-width="3"/>
+<line x1="249" y1="174" x2="261" y2="162" stroke="#ffac61" stroke-width="3"/>
+<circle cx="280" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="305" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="330" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="355" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="380" cy="168" r="6" fill="#68e0c8"/>
+<line x1="399" y1="162" x2="411" y2="174" stroke="#ffac61" stroke-width="3"/>
+<line x1="399" y1="174" x2="411" y2="162" stroke="#ffac61" stroke-width="3"/>
+<line x1="424" y1="162" x2="436" y2="174" stroke="#ffac61" stroke-width="3"/>
+<line x1="424" y1="174" x2="436" y2="162" stroke="#ffac61" stroke-width="3"/>
+<circle cx="455" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="480" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="505" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="530" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="555" cy="168" r="6" fill="#68e0c8"/>
+<text x="580" y="177" fill="#d1b0ff" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700">!</text>
+<circle cx="605" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="630" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="655" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="680" cy="168" r="6" fill="#68e0c8"/>
+<circle cx="705" cy="168" r="6" fill="#68e0c8"/>
+<text x="25" y="221" fill="#68e0c8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700">•   Present</text>
+<text x="180" y="221" fill="#ffac61" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700">×   Missing</text>
+<text x="360" y="221" fill="#68e0c8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700">=   Repeat</text>
+<text x="529" y="221" fill="#d1b0ff" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700">!   Disputed</text>
+<line x1="25" y1="245" x2="735" y2="245" stroke="#39546a" stroke-width="2"/>
+<text x="25" y="284" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="500">Before repair   /   7 holes in 4 ranges. Both venues missed 09:05.</text>
+</svg>

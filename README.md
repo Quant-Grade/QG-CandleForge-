@@ -1,12 +1,28 @@
 # CandleForge
 
-**A one-minute candle auditor for multi-exchange market data** · [Quant-Grade](https://github.com/Quant-Grade) / RaveBear
+[Quant-Grade](https://github.com/Quant-Grade)  /  [Field guide](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)  /  Multi-exchange data
 
-Both feeds have a candle at 09:23. Both missed 09:05. If I ask the collector for everything *since the last candle*, I can run it all day and never get that minute back.
-
-CandleForge checks the requested time window against the actual records for each venue. This public edition includes a working CSV auditor, a repair simulation and an offline dashboard with synthetic data.
+I built CandleForge to answer a question that a successful download leaves open. Which minutes can I actually account for, on which exchange, and which prices still disagree?
 
 [**Download the interactive replay**](https://raw.githubusercontent.com/Quant-Grade/QG-CandleForge-/main/demo.html) · [Get the whole project](https://github.com/Quant-Grade/QG-CandleForge-/archive/refs/heads/main.zip) · [Read the engineering notes](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/candleforge.md)
+
+## The newest candle cannot prove the rest arrived
+
+The original collector keeps each venue’s observations in its own daily Parquet partitions. SQLite tracks coverage and job state. A command line, local API and optional browser console give different views of the same collection problem.
+
+![At 09:05 both venue rows have gaps. North repeats 09:10 and South disputes 09:18.](docs/decision.svg)
+
+**Collection system · runnable CSV auditor.** The public replay works on two fictional feeds. The exchange connections, collection jobs and stored history stay private.
+
+### What a successful sync can miss
+
+Both feeds have a candle at 09:23. Both missed 09:05. If I ask for everything *since the last candle*, I can run the collector all day and never get that minute back. Even joining the two feeds hides the hole when both are silent.
+
+A backfill starts with a UTC calendar and subtracts each venue’s stored observations. It requests contiguous gaps, stops if a provider repeats its cursor and measures coverage again from storage. A partial response leaves a smaller hole. Overwriting a conflicting close would hide a different kind of failure.
+
+In an August 2026 collection check, the first pass inserted ten one-minute bars. A fresh process requested the same interval and downloaded zero. That checks reuse of stored coverage over one small window. It says little about provider reliability over a year.
+
+**One limit on that check.** Treat a venue with no trades separately from a failed download. An expected calendar finds missing observations. Only the venue contract and independent evidence can explain their absence.
 
 ![North price candles with coverage strips for both venues. Seven missing records form four repair ranges. South has one conflict.](art/coverage.svg)
 
@@ -79,4 +95,8 @@ This example assumes a continuous market with one expected bar per minute. A ven
 
 Run `python build_demo.py` to regenerate the sample walkthrough. Its annotations and controls are specific to the included scenario. Use the command-line auditor for other data.
 
-The wider CandleForge project also handles exchange adapters, storage and collection jobs. This repository isolates the coverage and repair logic so you can inspect it without exchange accounts or network access.
+---
+
+Data Collector extends the investigation from absent candles to late trades and revised volume.
+
+**Continue to [Data Collector](https://github.com/Quant-Grade/QG-Data-Collector)** · [All studies](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md) · [RaveBear](https://github.com/Quant-Grade)
