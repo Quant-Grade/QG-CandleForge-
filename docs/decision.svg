@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346" role="img"><title>CANDLEFORGE    /    The shared gap</title><rect width="760" height="346" rx="14" fill="#091725"/>
+<path d="M475 48 Q570 58 630 4 T765 8" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 53 Q570 63 630 9 T765 13" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 58 Q570 68 630 14 T765 18" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 63 Q570 73 630 19 T765 23" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 68 Q570 78 630 24 T765 28" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 73 Q570 83 630 29 T765 33" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 78 Q570 88 630 34 T765 38" fill="none" stroke="#183444" stroke-width="1.4"/>
+<text x="25" y="39" fill="#ffe6bf" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700">CANDLEFORGE    /    The shared gap</text>
+<line x1="25" y1="60" x2="735" y2="60" stroke="#39546a" stroke-width="2"/>
+<text x="150" y="103" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">00</text>
+<text x="270" y="103" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">05</text>
+<text x="390" y="103" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">10</text>
+<text x="510" y="103" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">15</text>
+<text x="630" y="103" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">20</text>
+<text x="702" y="103" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">23</text>
+<text x="26" y="103" fill="#aed0e3" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="500">09:xx</text>
+<rect x="254" y="116" width="32" height="101" rx="4" fill="#543728"/>
+<text x="26" y="149" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="500">North</text>
+<circle cx="150" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="174" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="198" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="222" cy="141" r="5" fill="#68e0c8"/>
+<text x="246" y="150" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">×</text>
+<text x="270" y="150" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">×</text>
+<text x="294" y="150" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">×</text>
+<circle cx="318" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="342" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="366" cy="141" r="5" fill="#68e0c8"/>
+<text x="390" y="150" fill="#68e0c8" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="600">=</text>
+<circle cx="414" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="438" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="462" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="486" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="510" cy="141" r="5" fill="#68e0c8"/>
+<text x="534" y="150" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">×</text>
+<circle cx="558" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="582" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="606" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="630" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="654" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="678" cy="141" r="5" fill="#68e0c8"/>
+<circle cx="702" cy="141" r="5" fill="#68e0c8"/>
+<text x="26" y="199" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="500">South</text>
+<circle cx="150" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="174" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="198" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="222" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="246" cy="191" r="5" fill="#68e0c8"/>
+<text x="270" y="200" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">×</text>
+<circle cx="294" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="318" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="342" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="366" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="390" cy="191" r="5" fill="#68e0c8"/>
+<text x="414" y="200" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">×</text>
+<text x="438" y="200" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">×</text>
+<circle cx="462" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="486" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="510" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="534" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="558" cy="191" r="5" fill="#68e0c8"/>
+<text x="582" y="200" fill="#d1b0ff" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600">!</text>
+<circle cx="606" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="630" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="654" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="678" cy="191" r="5" fill="#68e0c8"/>
+<circle cx="702" cy="191" r="5" fill="#68e0c8"/>
+<text x="25" y="260" fill="#68e0c8" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700">•  Present</text>
+<text x="202" y="260" fill="#ffac61" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700">×  Missing</text>
+<text x="381" y="260" fill="#68e0c8" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700">=  Repeat</text>
+<text x="556" y="260" fill="#d1b0ff" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700">!  Conflict</text>
+<line x1="25" y1="283" x2="735" y2="283" stroke="#365067" stroke-width="2"/>
+<text x="26" y="322" fill="#ffe6bf" text-anchor="start" font-family="Arial, sans-serif" font-size="26" font-weight="700">09:05 is missing on both exchanges.</text>
+</svg>
