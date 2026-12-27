@@ -2,21 +2,21 @@
 
 [Quant-Grade](https://github.com/Quant-Grade)  /  [Field guide](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)  /  Multi-exchange data
 
-I built CandleForge to answer a question that a successful download leaves open. Which minutes can I actually account for, on which exchange, and which prices still disagree?
+North and South both have a candle at 09:23. Both missed 09:05. If I keep asking for everything *since the last candle*, I can run the collector all day and never get that minute back.
 
 [**Download the interactive replay**](https://raw.githubusercontent.com/Quant-Grade/QG-CandleForge-/main/demo.html) · [Get the whole project](https://github.com/Quant-Grade/QG-CandleForge-/archive/refs/heads/main.zip) · [Read the engineering notes](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/candleforge.md)
 
-## The newest candle cannot prove the rest arrived
+## Start with the minutes that should exist
 
-The original collector keeps each venue’s observations in its own daily Parquet partitions. SQLite tracks coverage and job state. A command line, local API and optional browser console give different views of the same collection problem.
+I built CandleForge to check market history across exchanges. Even a full join of the two feeds misses a shared outage. The auditor starts with a calendar instead. In this synthetic sample, 24 UTC minutes across two exchanges give **48 expected records**.
 
-![At 09:05 both venue rows have gaps. North repeats 09:10 and South disputes 09:18.](docs/decision.svg)
+![The 09:05 column is empty in both rows. North repeats 09:10. Two South records disagree at 09:18.](docs/decision.svg)
 
-**Collection system · runnable CSV auditor.** The public replay works on two fictional feeds. The exchange connections, collection jobs and stored history stay private.
+The sample auditor reads local CSV files. The exchange connections, collection jobs and market history stay private.
 
-### What a successful sync can miss
+### How the original collector recovers
 
-Both feeds have a candle at 09:23. Both missed 09:05. If I ask for everything *since the last candle*, I can run the collector all day and never get that minute back. Even joining the two feeds hides the hole when both are silent.
+The collector keeps each venue’s observations in its own daily Parquet partitions. SQLite tracks coverage and job state. A command line, local API and optional browser console give different views of the same collection problem.
 
 A backfill starts with a UTC calendar and subtracts each venue’s stored observations. It requests contiguous gaps, stops if a provider repeats its cursor and measures coverage again from storage. A partial response leaves a smaller hole. Overwriting a conflicting close would hide a different kind of failure.
 
@@ -35,9 +35,9 @@ Save [demo.html](demo.html) and open it in a browser. If GitHub shows the source
 3. Select **Run again**. The second pass has nothing left to request.
 4. Expand **Review the two South candles**. The purple mark stays on the chart for a reason.
 
-## Forty-eight timestamps, forty-seven unambiguous candles
+## 24 minutes, 48 expected candles, one disputed close
 
-![After repair, all 48 timestamps are present. The South chart leaves the disputed candle at 09:18 unresolved.](art/repaired.svg)
+![After repair, both venues cover all 24 minutes. South’s disputed 09:18 candle stays blank.](art/repaired.svg)
 
 At 09:18 two South records agree on the open, high, low and volume. One closes at **126** and the other at **123**. Choosing the last arrival would make the chart depend on file order. The auditor keeps both versions for review and the chart leaves that candle undrawn.
 
